@@ -1,48 +1,18 @@
 {
-  "updatedAt": "2026-12-27T05:53:25.353Z",
+  "updatedAt": "2026-12-27T13:28:11.993Z",
   "sourcePage": "https://gga.kr/pds/w_.php",
   "method": "IMOC/JMA wave map color sampling near Busan coast. Values are coarse wave-height bands, not buoy readings.",
   "forecastHours": [
     {
-      "time": "2026-12-27T09:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_00.png?9056",
-      "spots": {
-        "songjeong": {
-          "available": true,
-          "heightM": 2.25,
-          "band": "200-249cm",
-          "sampleCount": 213,
-          "dominantCount": 106,
-          "pixel": {
-            "x": 348,
-            "y": 318,
-            "radius": 7
-          }
-        },
-        "dadaepo": {
-          "available": true,
-          "heightM": 2.75,
-          "band": "250-299cm",
-          "sampleCount": 223,
-          "dominantCount": 179,
-          "pixel": {
-            "x": 341,
-            "y": 326,
-            "radius": 7
-          }
-        }
-      }
-    },
-    {
       "time": "2026-12-27T15:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_02.png?7884",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_00.png?28210",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 213,
-          "dominantCount": 136,
+          "dominantCount": 140,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -65,14 +35,14 @@
     },
     {
       "time": "2026-12-27T21:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_04.png?508",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_02.png?13271",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 213,
-          "dominantCount": 151,
+          "dominantCount": 153,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -84,7 +54,7 @@
           "heightM": 2.25,
           "band": "200-249cm",
           "sampleCount": 223,
-          "dominantCount": 167,
+          "dominantCount": 197,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -95,14 +65,14 @@
     },
     {
       "time": "2026-12-28T03:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_06.png?26738",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_04.png?30243",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 213,
-          "dominantCount": 127,
+          "dominantCount": 132,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -114,7 +84,7 @@
           "heightM": 2.25,
           "band": "200-249cm",
           "sampleCount": 223,
-          "dominantCount": 163,
+          "dominantCount": 185,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -125,14 +95,14 @@
     },
     {
       "time": "2026-12-28T09:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_08.png?9955",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_06.png?2613",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 211,
-          "dominantCount": 94,
+          "dominantCount": 99,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -144,7 +114,7 @@
           "heightM": 2.25,
           "band": "200-249cm",
           "sampleCount": 221,
-          "dominantCount": 191,
+          "dominantCount": 175,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -155,14 +125,14 @@
     },
     {
       "time": "2026-12-28T15:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_10.png?3787",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_08.png?13274",
       "spots": {
         "songjeong": {
           "available": true,
-          "heightM": 1.25,
-          "band": "100-149cm",
+          "heightM": 1.75,
+          "band": "150-199cm",
           "sampleCount": 211,
-          "dominantCount": 112,
+          "dominantCount": 107,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -185,14 +155,14 @@
     },
     {
       "time": "2026-12-28T21:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_12.png?27495",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_10.png?21001",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
           "sampleCount": 183,
-          "dominantCount": 179,
+          "dominantCount": 175,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -204,7 +174,7 @@
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 223,
-          "dominantCount": 152,
+          "dominantCount": 165,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -215,14 +185,14 @@
     },
     {
       "time": "2026-12-29T03:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_14.png?10172",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_12.png?560",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
-          "sampleCount": 181,
-          "dominantCount": 181,
+          "sampleCount": 155,
+          "dominantCount": 155,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -245,14 +215,14 @@
     },
     {
       "time": "2026-12-29T09:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_16.png?3430",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_14.png?16188",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
           "sampleCount": 189,
-          "dominantCount": 174,
+          "dominantCount": 168,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -264,7 +234,7 @@
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 223,
-          "dominantCount": 179,
+          "dominantCount": 187,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -275,14 +245,14 @@
     },
     {
       "time": "2026-12-29T15:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_18.png?4612",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_16.png?22646",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
-          "sampleCount": 203,
-          "dominantCount": 186,
+          "sampleCount": 213,
+          "dominantCount": 166,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -294,7 +264,7 @@
           "heightM": 1.75,
           "band": "150-199cm",
           "sampleCount": 223,
-          "dominantCount": 183,
+          "dominantCount": 205,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -305,14 +275,14 @@
     },
     {
       "time": "2026-12-29T21:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_20.png?15971",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_18.png?30193",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
-          "sampleCount": 200,
-          "dominantCount": 200,
+          "sampleCount": 202,
+          "dominantCount": 202,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -324,7 +294,7 @@
           "heightM": 1.25,
           "band": "100-149cm",
           "sampleCount": 225,
-          "dominantCount": 157,
+          "dominantCount": 171,
           "pixel": {
             "x": 341,
             "y": 326,
@@ -335,14 +305,14 @@
     },
     {
       "time": "2026-12-30T03:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_22.png?31818",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_20.png?22426",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
-          "sampleCount": 173,
-          "dominantCount": 173,
+          "sampleCount": 156,
+          "dominantCount": 156,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -365,14 +335,14 @@
     },
     {
       "time": "2026-12-30T09:00:00+09:00",
-      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_24.png?19907",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_22.png?8566",
       "spots": {
         "songjeong": {
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
-          "sampleCount": 68,
-          "dominantCount": 68,
+          "sampleCount": 45,
+          "dominantCount": 45,
           "pixel": {
             "x": 348,
             "y": 318,
@@ -383,13 +353,27 @@
           "available": true,
           "heightM": 1.25,
           "band": "100-149cm",
-          "sampleCount": 188,
-          "dominantCount": 188,
+          "sampleCount": 160,
+          "dominantCount": 160,
           "pixel": {
             "x": 341,
             "y": 326,
             "radius": 7
           }
+        }
+      }
+    },
+    {
+      "time": "2026-12-30T15:00:00+09:00",
+      "imageUrl": "https://www.imocwx.com/cwm/cwmsjp_24.png?9815",
+      "spots": {
+        "songjeong": {
+          "available": false,
+          "reason": "No wave-color pixels sampled near Busan coast"
+        },
+        "dadaepo": {
+          "available": false,
+          "reason": "No wave-color pixels sampled near Busan coast"
         }
       }
     }
